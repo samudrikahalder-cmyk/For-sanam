@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You Sanam</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #ffe6f0, #fff);
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* envelope */
+.envelope {
+    width: 320px;
+    height: 200px;
+    background: #ffb6c1;
+    position: relative;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: 0.5s;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 160px solid transparent;
+    border-right: 160px solid transparent;
+    border-top: 100px solid #ff8fab;
+}
+
+/* letter */
+.letter {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    background: white;
+    padding: 20px;
+    overflow-y: auto;
+    transform: translateY(120%);
+    transition: 0.8s ease;
+    border-radius: 10px;
+}
+
+.envelope.open .letter {
+    transform: translateY(0%);
+}
+
+.title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+.message {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.tulip {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="envelope" onclick="this.classList.toggle('open')">
+
+    <div class="letter">
+        <div class="title">𝖲𝖺𝗇𝖺𝗆</div>
+
+        <div class="message">
+I have a message for you<br><br>
+
+I don't want to lose you my friend ... you matter to me more than I showed.<br><br>
+
+I'm really sorry for my actions. I know I disappeared everytime, even after apologing, and that's on me. I understand why it made you feel like there were no efforts.<br><br>
+
+To be honest I'm not going to force you... if you don't feel the bond the same way anymore, I got it. But I still want to fix our friendship because you truly matter to me.<br><br>
+
+I really don't know anything about coding I took help from chatgpt. If there's anything wrong you can tell me. And tbh if I lose you it would be my biggest loss.<br><br>
+
+I have never been this scared of losing a friend before.<br><br>
+
+Meeting you was the best thing that happened to me last year... I hope you stay.
+        </div>
+    </div>
+
+</div>
+
+<div class="tulip">🌷</div>
+
+</body>
+</html>
